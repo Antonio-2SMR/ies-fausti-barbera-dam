@@ -1,4 +1,4 @@
-Programación (Aprendemos sobre el lenguaje de programación conocido como java), RAUL MARTINEZ SALVADOR 1ºDAM
+Programació (Aprendemos sobre el lenguaje de programación conocido como java), RAUL MARTINEZ SALVADOR 1ºDAM
 
 # Clone this repository
 $ git clone https://github.com/amitmerchant1990/electron-markdownify
