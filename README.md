@@ -1,16 +1,18 @@
-# Aqui Kevin
-## Tienes que crear un archivo en cada carpeta que diga el Nombre y descripción del módulo, docente y curso (de ese modulo) y pegar literalmente esto:
-# Clone this repository
-$ git clone https://github.com/amitmerchant1990/electron-markdownify
-# Go into the repository 
-$ cd electron-markdownify
-# Install dependencies 
-$ npm install
-# Run the app 
-$ npm start
-# Si queres copiar lo que haga en el fixhero que halla creado yo y lo pegas en el tuyo tambien sirve.
-## Cualquier duda mandame un mensaje
+# Que hay en el repositorio
+Este repositorio va a contener informacion de los modulos de 1º de DAM
+## Asignaturas
+1. Base de datos (bas)
+2. Entorno de desarrollo (ed)
+3. Ingles (ing)
+4. Lenguaje de marcas (len)
+5. Programacion (Prog)
+6. Sistemas informaticos (sis)
 
+## Docentes
+- Sergio Laguna
+- Jorge Sanchez
+- Pilar Maria Perello
+- BORJA MANTECON
 
 
 # ies-fausti-barbera-dam
